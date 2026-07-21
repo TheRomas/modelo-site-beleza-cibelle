@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cibelle Moura - Designer e Micropigmentação de Sobrancelhas & Lábios. Realce sua beleza natural com design personalizado, micropigmentação realista, micro labial e lash lifting. Agende online pelo WhatsApp.">
+  <title>Cibelle Moura | Designer e Micropigmentação</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header id="header">
+    <a href="#home" class="logo">
+      <span class="logo-main">Cibelle Moura</span>
+      <span class="logo-sub">Design & Micropigmentação</span>
+    </a>
+    
+    <ul class="nav-menu" id="nav-menu">
+      <li><a href="#home" class="nav-link active">Início</a></li>
+      <li><a href="#services" class="nav-link">Serviços</a></li>
+      <li><a href="#gallery" class="nav-link">Portfólio</a></li>
+      <li><a href="#about" class="nav-link">Sobre Mim</a></li>
+      <li><a href="#booking" class="nav-link">Agendamento</a></li>
+    </ul>
+    
+    <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">
+      Agendar Horário
+    </button>
+    
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle">Estúdio de Beleza Premium</span>
+        <h1 class="hero-title">Realçando a sua beleza com <span>um olhar diferente</span></h1>
+        <p class="hero-description">
+          Especialista em design estratégico, micropigmentação realista de sobrancelhas e lábios (micro labial), além de tratamentos exclusivos para o seu olhar.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn btn-primary" onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">
+            Agendar Agora
+          </button>
+          <a href="#services" class="btn btn-secondary">
+            Ver Serviços
+          </a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-image-frame">
+          <!-- Real micro-pigmentation result image from Wix -->
+          <img src="assets/wix_image_5.jpg" alt="Micropigmentação de Sobrancelha por Cibelle Moura">
+        </div>
+        <div class="hero-badge">
+          <div class="hero-badge-icon">
+            <i class="fa-regular fa-star"></i>
+          </div>
+          <div class="hero-badge-text">
+            <h4>100%</h4>
+            <p>Clientes Satisfeitas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-bg reveal">
+    <div class="section-header">
+      <span class="section-subtitle">O que fazemos</span>
+      <h2 class="section-title">Menu de Serviços</h2>
+    </div>
+    
+    <ul class="services-tabs">
+      <li><button class="tab-btn active" data-tab="all">Todos</button></li>
+      <li><button class="tab-btn" data-tab="design">Design & Henna</button></li>
+      <li><button class="tab-btn" data-tab="tratamentos">Micropigmentação & Lábios</button></li>
+    </ul>
+    
+    <div class="services-grid" id="services-grid">
+      <!-- Service 1: Sobrancelha Simples -->
+      <div class="service-card" data-category="design">
+        <div class="service-header">
+          <h3 class="service-title">Sobrancelha Simples</h3>
+          <span class="service-price">R$ 35</span>
+        </div>
+        <p class="service-desc">Mapeamento facial geométrico e design personalizado respeitando o crescimento e formato natural do seu rosto.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 30 min</span>
+          <button class="service-book-btn" onclick="selectService('Sobrancelha Simples')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+
+      <!-- Service 2: Sobrancelha com Henna -->
+      <div class="service-card" data-category="design">
+        <div class="service-header">
+          <h3 class="service-title">Sobrancelha de Henna</h3>
+          <span class="service-price">R$ 50</span>
+        </div>
+        <p class="service-desc">Design personalizado com aplicação de henna premium de alta fixação para preencher falhas e dar volume temporário.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 45 min</span>
+          <button class="service-book-btn" onclick="selectService('Sobrancelha de Henna')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+
+      <!-- Service 3: Design + Buço -->
+      <div class="service-card" data-category="design">
+        <div class="service-header">
+          <h3 class="service-title">Design + Buço</h3>
+          <span class="service-price">R$ 45</span>
+        </div>
+        <p class="service-desc">Combo completo de design geométrico de sobrancelhas com remoção delicada dos pelos do buço com linha ou cera.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 40 min</span>
+          <button class="service-book-btn" onclick="selectService('Design + Buço')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+      
+      <!-- Service 4: Retoque Anual -->
+      <div class="service-card" data-category="tratamentos">
+        <div class="service-header">
+          <h3 class="service-title">Retoque Anual</h3>
+          <span class="service-price">R$ 80</span>
+        </div>
+        <p class="service-desc">Manutenção e revitalização anual para manter sua micropigmentação viva, definida e com aspecto natural.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 45 min</span>
+          <button class="service-book-btn" onclick="selectService('Retoque Anual')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+      
+      <!-- Service 5: Serviço Completo -->
+      <div class="service-card" data-category="tratamentos">
+        <div class="service-header">
+          <h3 class="service-title">Serviço Completo</h3>
+          <span class="service-price">R$ 180</span>
+        </div>
+        <p class="service-desc">Procedimento completo de micropigmentação realista com preenchimento fio a fio para sobrancelhas densas e sem falhas.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 1h 30min</span>
+          <button class="service-book-btn" onclick="selectService('Serviço Completo de Sobrancelhas')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+
+      <!-- Service 6: Micropigmentação Labial -->
+      <div class="service-card" data-category="tratamentos">
+        <div class="service-header">
+          <h3 class="service-title">Micro Labial</h3>
+          <span class="service-price">R$ 220</span>
+        </div>
+        <p class="service-desc">Revitalização, contorno e definição labial com efeito aquarela. Lábios saudáveis, corados e com brilho natural.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 1h 45min</span>
+          <button class="service-book-btn" onclick="selectService('Micropigmentação Labial')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+
+      <!-- Service 7: Brow Lamination -->
+      <div class="service-card" data-category="tratamentos">
+        <div class="service-header">
+          <h3 class="service-title">Brow Lamination</h3>
+          <span class="service-price">R$ 120</span>
+        </div>
+        <p class="service-desc">Alinhamento, nutrição e fixação dos fios das sobrancelhas para cima, resultando em um visual encorpado, selvagem e moderno.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 1h 00min</span>
+          <button class="service-book-btn" onclick="selectService('Brow Lamination')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+
+      <!-- Service 8: Lash Lifting -->
+      <div class="service-card" data-category="tratamentos">
+        <div class="service-header">
+          <h3 class="service-title">Lash Lifting</h3>
+          <span class="service-price">R$ 130</span>
+        </div>
+        <p class="service-desc">Curvatura permanente e hidratação profunda dos cílios naturais, dando efeito rímel sem necessidade de extensões artificiais.</p>
+        <div class="service-footer">
+          <span class="service-meta"><i class="fa-regular fa-clock"></i> 1h 15min</span>
+          <button class="service-book-btn" onclick="selectService('Lash Lifting')">Agendar <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery / Portfolio Section -->
+  <section id="gallery" class="reveal">
+    <div class="section-header">
+      <span class="section-subtitle">Nossos resultados</span>
+      <h2 class="section-title">Galeria de Resultados</h2>
+    </div>
+    
+    <div class="gallery-container">
+      <div class="gallery-grid">
+        <!-- Item 1 - Big grid entry -->
+        <div class="gallery-item large">
+          <img src="assets/wix_image_2.jpg" alt="Design de Sobrancelhas Perfeito">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Micropigmentação</span>
+              <h3 class="gallery-title">Design de Sobrancelhas</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 2 - Regular entry -->
+        <div class="gallery-item">
+          <img src="assets/wix_image_4.jpg" alt="Retoque de Micropigmentação">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Sobrancelhas</span>
+              <h3 class="gallery-title">Retoque & Definição</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 3 - Tall entry -->
+        <div class="gallery-item tall">
+          <img src="assets/wix_image_5.jpg" alt="Micropigmentação Realista Close-up">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Micropigmentação</span>
+              <h3 class="gallery-title">Fio a Fio Realista</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 4 - Regular entry -->
+        <div class="gallery-item">
+          <img src="assets/wix_image_7.jpg" alt="Brow Lamination Detalhe">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Sobrancelhas</span>
+              <h3 class="gallery-title">Brow Lamination</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 5 - Tall entry -->
+        <div class="gallery-item tall">
+          <img src="assets/micro_labial.png" alt="Micropigmentação Labial Efeito Aquarela">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Micropigmentação</span>
+              <h3 class="gallery-title">Micropigmentação Labial</h3>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 6 - Large entry -->
+        <div class="gallery-item large">
+          <img src="assets/wix_image_9.jpg" alt="Design e Henna Premium">
+          <div class="gallery-overlay">
+            <div class="gallery-info">
+              <span class="gallery-category">Sobrancelhas</span>
+              <h3 class="gallery-title">Aplicação de Henna</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-bg reveal">
+    <div class="about-container">
+      <div class="about-images">
+        <img src="assets/wix_image_10.jpg" alt="Cibelle Moura no Estúdio" class="about-img-main">
+        <img src="assets/wix_image_4.jpg" alt="Atendimento Profissional de Micropigmentação" class="about-img-sub">
+      </div>
+      <div class="about-content">
+        <span class="section-subtitle">Quem sou eu</span>
+        <h2 class="section-title" style="margin-bottom: 24px;">Sobre Cibelle Moura</h2>
+        <p class="about-text">
+          Olá! Sou a Cibelle Moura, esteticista apaixonada por realçar o olhar e a autoestima das pessoas. Com especialização em design estratégico de sobrancelhas e técnicas modernas de micropigmentação realista, meu objetivo é valorizar suas expressões respeitando a sua individualidade e beleza natural.
+        </p>
+        <p class="about-text">
+          No meu estúdio, focamos no cuidado personalizado da região facial, oferecendo desde o design clássico de sobrancelhas até procedimentos mais modernos como micropigmentação labial (micro labial), micropigmentação de sobrancelhas realista, Brow Lamination e Lash Lifting. Utilizamos apenas materiais descartáveis ou esterilizados em autoclave, garantindo a sua total segurança.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-icon"><i class="fa-solid fa-heart"></i></span>
+            <div>
+              <h4 class="highlight-title">Atendimento Humano</h4>
+              <p class="highlight-desc">Mapeamento e design criados de forma única para o seu rosto.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon"><i class="fa-solid fa-shield-halved"></i></span>
+            <div>
+              <h4 class="highlight-title">Biossegurança Rígida</h4>
+              <p class="highlight-desc">Materiais 100% esterilizados em autoclave e descartáveis.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon"><i class="fa-solid fa-award"></i></span>
+            <div>
+              <h4 class="highlight-title">Alta Durabilidade</h4>
+              <p class="highlight-desc">Pigmentos e tinturas selecionados para melhor fixação.</p>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-icon"><i class="fa-solid fa-house-chimney"></i></span>
+            <div>
+              <h4 class="highlight-title">Espaço Acolhedor</h4>
+              <p class="highlight-desc">Climatizado e preparado para uma experiência relaxante.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="reveal">
+    <div class="testimonials-container">
+      <div class="testimonials-slider">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card active">
+          <div class="testimonial-quote">"Uhu!! Amei Ci, arrasei! Minhas sobrancelhas ficaram perfeitas e super naturais."</div>
+          <div class="testimonial-author">J. Cordeiro</div>
+          <div class="testimonial-role">Cliente Recorrente</div>
+        </div>
+        
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"Agora de sobrancelha nova me sinto totalmente renovada. Eu quase não tinha fios, ficou incrível."</div>
+          <div class="testimonial-author">Andreia M.</div>
+          <div class="testimonial-role">Cliente Micropigmentação</div>
+        </div>
+        
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <div class="testimonial-quote">"Amei minha micropigmentação labial! Ficou super sutil, parecendo uma cor saudável de boca. Amei o estúdio!"</div>
+          <div class="testimonial-author">Sandra S.</div>
+          <div class="testimonial-role">Cliente Micro Labial</div>
+        </div>
+      </div>
+      
+      <div class="testimonials-nav">
+        <button class="nav-dot active" data-index="0"></button>
+        <button class="nav-dot" data-index="1"></button>
+        <button class="nav-dot" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking section-bg reveal">
+    <div class="booking-container">
+      <div class="booking-info">
+        <div class="booking-info-header">
+          <h3>Agende sua Sessão</h3>
+          <p>Selecione o serviço ideal e o horário de sua preferência. Estaremos prontos para atendê-la.</p>
+        </div>
+        
+        <ul class="booking-details-list">
+          <li class="booking-detail-item">
+            <span class="booking-detail-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div class="booking-detail-text">
+              <h5>Nosso Endereço</h5>
+              <p>Rua Padre Juan de Solorzano, 163<br>São Paulo, SP</p>
+            </div>
+          </li>
+          <li class="booking-detail-item">
+            <span class="booking-detail-icon"><i class="fa-solid fa-clock"></i></span>
+            <div class="booking-detail-text">
+              <h5>Horários de Funcionamento</h5>
+              <p>Terça a Sábado: 09h às 19h</p>
+            </div>
+          </li>
+          <li class="booking-detail-item">
+            <span class="booking-detail-icon"><i class="fa-solid fa-phone"></i></span>
+            <div class="booking-detail-text">
+              <h5>Contato Direto</h5>
+              <p>(11) 97403-6983<br>contato@romanosv3-studio.web.app</p>
+            </div>
+          </li>
+        </ul>
+        
+        <div class="booking-socials">
+          <a href="https://www.instagram.com/studiocibelle" target="_blank" aria-label="Instagram" class="social-link">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/5511974036983" target="_blank" aria-label="WhatsApp" class="social-link">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="booking-form-wrapper">
+        <form class="booking-form" id="bookingForm">
+          <div class="form-group full-width">
+            <label class="form-label" for="name">Seu Nome Completo</label>
+            <input type="text" id="name" class="form-control" placeholder="Ex: Maria Silva" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="phone">Seu WhatsApp</label>
+            <input type="tel" id="phone" class="form-control" placeholder="Ex: (11) 99999-9999" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="service">Serviço Desejado</label>
+            <select id="service" class="form-control" required>
+              <option value="" disabled selected>Selecione um serviço...</option>
+              <optgroup label="Design & Henna">
+                <option value="Sobrancelha Simples (R$ 35)">Sobrancelha Simples — R$ 35</option>
+                <option value="Sobrancelha de Henna (R$ 50)">Sobrancelha de Henna — R$ 50</option>
+                <option value="Design + Buço (R$ 45)">Design + Buço — R$ 45</option>
+              </optgroup>
+              <optgroup label="Micropigmentação & Lábios">
+                <option value="Micropigmentação Labial (R$ 220)">Micropigmentação Labial — R$ 220</option>
+                <option value="Retoque Anual (R$ 80)">Retoque Anual — R$ 80</option>
+                <option value="Serviço Completo de Sobrancelhas (R$ 180)">Serviço Completo — R$ 180</option>
+                <option value="Brow Lamination (R$ 120)">Brow Lamination — R$ 120</option>
+                <option value="Lash Lifting (R$ 130)">Lash Lifting — R$ 130</option>
+              </optgroup>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="date">Data</label>
+            <input type="date" id="date" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label" for="time">Horário</label>
+            <select id="time" class="form-control" required>
+              <option value="" disabled selected>Selecione o horário...</option>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+              <option value="17:00">17:00</option>
+              <option value="18:00">18:00</option>
+            </select>
+          </div>
+          
+          <div class="form-group full-width">
+            <label class="form-label" for="notes">Observações Adicionais (Opcional)</label>
+            <textarea id="notes" class="form-control" placeholder="Algum detalhe ou dúvida sobre o procedimento?"></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary">
+            Confirmar e Enviar pelo WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram Showcase Section -->
+  <section class="reveal" style="padding-bottom: 60px;">
+    <div class="section-header" style="margin-bottom: 40px;">
+      <span class="section-subtitle">Siga-nos</span>
+      <h2 class="section-title"><a href="https://www.instagram.com/studiocibelle" target="_blank">Instagram @studiocibelle</a></h2>
+    </div>
+    <div class="instagram-grid">
+      <a href="https://www.instagram.com/studiocibelle" target="_blank" class="instagram-post">
+        <img src="assets/wix_image_2.jpg" alt="Instagram Post 1">
+        <div class="instagram-post-overlay">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/studiocibelle" target="_blank" class="instagram-post">
+        <img src="assets/wix_image_4.jpg" alt="Instagram Post 2">
+        <div class="instagram-post-overlay">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/studiocibelle" target="_blank" class="instagram-post">
+        <img src="assets/wix_image_5.jpg" alt="Instagram Post 3">
+        <div class="instagram-post-overlay">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/studiocibelle" target="_blank" class="instagram-post">
+        <img src="assets/wix_image_7.jpg" alt="Instagram Post 4">
+        <div class="instagram-post-overlay">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/studiocibelle" target="_blank" class="instagram-post">
+        <img src="assets/micro_labial.png" alt="Instagram Post 5">
+        <div class="instagram-post-overlay">
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-about">
+        <h4>Cibelle Moura</h4>
+        <p>Realçando sobrancelhas e revelando a sua verdadeira expressão através do design estratégico, micropigmentação de sobrancelhas e lábios.</p>
+        <div class="booking-socials" style="margin-top: 15px;">
+          <a href="https://www.instagram.com/studiocibelle" target="_blank" aria-label="Instagram" class="social-link">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://wa.me/5511974036983" target="_blank" aria-label="WhatsApp" class="social-link">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h5>Links Rápidos</h5>
+        <ul class="footer-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#services">Menu de Serviços</a></li>
+          <li><a href="#gallery">Nossos Resultados</a></li>
+          <li><a href="#about">Sobre Cibelle</a></li>
+          <li><a href="#booking">Fazer Agendamento</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h5>Nossos Serviços</h5>
+        <ul class="footer-links">
+          <li><a href="#services">Micropigmentação Labial</a></li>
+          <li><a href="#services">Micropigmentação Sobrancelha</a></li>
+          <li><a href="#services">Design de Sobrancelhas</a></li>
+          <li><a href="#services">Sobrancelhas de Henna</a></li>
+          <li><a href="#services">Brow Lamination</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h5>Onde Estamos</h5>
+        <ul class="footer-contact-list">
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Rua Padre Juan de Solorzano, 163<br>São Paulo - SP</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <span>(11) 97403-6983</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-envelope"></i>
+            <span>contato@romanosv3-studio.web.app</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Cibelle Moura - Design & Micropigmentação. Todos os direitos reservados.</p>
+      <p>Desenvolvido por <a href="https://romanosv3-studio.web.app/" target="_blank" style="color: var(--accent-gold); font-weight: 600;">Romanosv3 Studio</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5511974036983?text=Ol%C3%A1!%20Vim%20pelo%20modelo%20de%20site%20de%20beleza%20do%20Romanosv3%20Studio%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." 
+     target="_blank" class="whatsapp-float" aria-label="Enviar mensagem no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- JavaScript Behavior File -->
+  <script src="index.js"></script>
+</body>
+</html>
